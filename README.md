@@ -29,7 +29,10 @@
  - metamorphosis: annotated Metamorphosis data
 
 Folder narrativity arcs:
-- Metamorphosis_German.csv: German original text gold standard data to compare other languages to
+- Metamorphosis_*language*.csv: Metamorphosis annotations per languages
 - narrative_graph.ipynb: Create narrativity graphs
 
+Folder guidelines:
+- Annotation guidelines
+- Curation guidelines
  
