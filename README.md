@@ -22,7 +22,7 @@
  - evaluate_oof_corrected.ipynb: evaluated corrected data
 
  Folder external:
- - train_final_fit.py: train the KFold train models over all datat for a final 
+ - train_final_fit.py: train the KFold train models over all data for a final 
  - predict_and_evaluate_external.py: predict on unseen data
  - correct_external_predictions.py: correct inconsistent BIO tags on unseen data
  - evaluate_external_corrected.ipynb: evaluate corrected unseen data
